@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSGurukul - Excellence in Education</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">NS</div>
+                <div class="logo-text">
+                    <h1>NSGurukul</h1>
+                    <p>Excellence in Education Since 2019</p>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#" class="nav-link" data-page="about">About Us</a></li>
+                    <li><a href="#" class="nav-link" data-page="admission">Admission</a></li>
+                    <li><a href="#" class="nav-link" data-page="program">Programs</a></li>
+                    <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+                    <li><a href="#" class="nav-link" data-page="photo">Photos</a></li>
+                    <li><a href="#" class="nav-link" data-page="video">Videos</a></li>
+                    <li><a href="#" class="nav-link" data-page="application">Application</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <h2>Welcome to NSGurukulam</h2>
+                <p>Transforming lives through quality education, holistic development, and innovative learning methodologies since 2019.</p>
+                <a href="#" class="cta-button nav-link" data-page="admission">Apply Now</a>
+            </div>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Quality Education</h3>
+                    <p>We provide top-notch education with a curriculum designed to meet global standards while preserving cultural values.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Expert Faculty</h3>
+                    <p>Our experienced and dedicated faculty members are committed to nurturing each student's potential.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Holistic Development</h3>
+                    <p>We focus on the overall development of students - academic, physical, emotional, and spiritual.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <h2 class="page-title">Why Choose NSGurukulam?</h2>
+                <p style="max-width: 800px; margin: 0 auto 30px;">We blend traditional teaching methods with modern technology to create a unique learning environment that prepares students for future challenges.</p>
+                <a href="#" class="cta-button nav-link" data-page="about">Learn More About Us</a>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <h2 class="page-title">About NSGurukulam</h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Mission & Vision</h3>
+                    <p>NSGurukulam was established in 2019 with a vision to provide quality education that combines traditional values with modern knowledge. Our mission is to create responsible global citizens who can contribute positively to society.</p>
+                    <p>Located in Saket-5, Dhumbarahi, we offer a nurturing environment where students can explore their potential and develop critical thinking skills. Our approach emphasizes not just academic excellence but also character building and ethical values.</p>
+                    <p>With a dedicated team of educators and state-of-the-art facilities, we strive to make learning an engaging and transformative experience for every student.</p>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="NSGurukulam Campus">
+                </div>
+            </div>
+            
+            <div style="background-color: var(--light-blue); padding: 40px; border-radius: var(--border-radius); margin-top: 40px;">
+                <h3 style="color: var(--primary-color); text-align: center; margin-bottom: 20px;">Our Core Values</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                    <div style="text-align: center;">
+                        <h4 style="color: var(--primary-color); margin-bottom: 10px;">Excellence</h4>
+                        <p>Striving for the highest standards in all aspects of education.</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="color: var(--primary-color); margin-bottom: 10px;">Integrity</h4>
+                        <p>Upholding ethical principles and honesty in all endeavors.</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="color: var(--primary-color); margin-bottom: 10px;">Innovation</h4>
+                        <p>Embracing creative approaches to teaching and learning.</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="color: var(--primary-color); margin-bottom: 10px;">Community</h4>
+                        <p>Fostering a sense of belonging and social responsibility.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Admission Page -->
+        <section id="admission" class="page">
+            <h2 class="page-title">Admission Process</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">We welcome students who are eager to learn and grow. Our admission process is designed to be simple and transparent.</p>
+            
+            <div class="admission-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Inquiry</h3>
+                    <p>Submit an inquiry form online or visit our campus to learn more about our programs and facilities.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Application</h3>
+                    <p>Fill out the application form with required details and submit necessary documents.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Assessment</h3>
+                    <p>Students may be invited for an assessment or interview based on the program requirements.</p>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Enrollment</h3>
+                    <p>Successful applicants will receive an offer letter and can complete the enrollment process.</p>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 50px;">
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Ready to Begin Your Journey?</h3>
+                <p style="max-width: 700px; margin: 0 auto 30px;">Start your application process today and take the first step towards a transformative educational experience at NSGurukulam.</p>
+                <a href="#" class="cta-button nav-link" data-page="application">Start Application</a>
+            </div>
+        </section>
+
+        <!-- Programs Page -->
+        <section id="program" class="page">
+            <h2 class="page-title">Our Programs</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">NSGurukulam offers a range of programs designed to cater to different age groups and learning needs.</p>
+            
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Early Childhood</h3>
+                        <p>Ages 3-5 years</p>
+                    </div>
+                    <div class="program-body">
+                        <p>Our early childhood program focuses on developing foundational skills through play-based learning and creative activities.</p>
+                        <ul>
+                            <li>Language development</li>
+                            <li>Basic numeracy skills</li>
+                            <li>Social and emotional growth</li>
+                            <li>Creative expression</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Primary Education</h3>
+                        <p>Grades 1-5</p>
+                    </div>
+                    <div class="program-body">
+                        <p>A comprehensive curriculum that builds strong academic foundations while encouraging curiosity and critical thinking.</p>
+                        <ul>
+                            <li>Core subject mastery</li>
+                            <li>Science exploration</li>
+                            <li>Language arts</li>
+                            <li>Physical education</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Middle School</h3>
+                        <p>Grades 6-8</p>
+                    </div>
+                    <div class="program-body">
+                        <p>Designed to help students transition to more advanced concepts while developing independent learning skills.</p>
+                        <ul>
+                            <li>Advanced mathematics</li>
+                            <li>Science laboratories</li>
+                            <li>Social studies</li>
+                            <li>Technology integration</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="program-card">
+                    <div class="program-header">
+                        <h3>Secondary Education</h3>
+                        <p>Grades 9-12</p>
+                    </div>
+                    <div class="program-body">
+                        <p>Preparing students for higher education and future careers with specialized streams and career counseling.</p>
+                        <ul>
+                            <li>Science/Commerce streams</li>
+                            <li>College preparation</li>
+                            <li>Career guidance</li>
+                            <li>Leadership development</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background-color: var(--light-blue); padding: 40px; border-radius: var(--border-radius); margin-top: 50px;">
+                <h3 style="color: var(--primary-color); text-align: center; margin-bottom: 20px;">Special Programs</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                    <div style="text-align: center;">
+                        <h4 style="color: var(--primary-color); margin-bottom: 10px;">After-School Activities</h4>
+                        <p>Music, art, sports, and coding classes to develop diverse talents.</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="color: var(--primary-color); margin-bottom: 10px;">Summer Camps</h4>
+                        <p>Fun and educational programs during summer vacations.</p>
+                    </div>
+                    <div style="text-align: center;">
+                        <h4 style="color: var(--primary-color); margin-bottom: 10px;">Remedial Classes</h4>
+                        <p>Additional support for students who need extra help in specific subjects.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page">
+            <h2 class="page-title">Contact Us</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">We'd love to hear from you. Reach out to us through any of the following channels.</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3 style="color: var(--primary-color); margin-bottom: 30px;">Get in Touch</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Saket-5, Dhumbarahi, Kathmandu, Nepal</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>011-491466</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>nsgurukul@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Office Hours</h4>
+                            <p>Sunday-Friday: 9:00 AM - 5:00 PM</p>
+                            <p>Saturday: 10:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 30px;">
+                        <h4 style="color: var(--primary-color); margin-bottom: 15px;">Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div style="background-color: white; padding: 30px; border-radius: var(--border-radius); box-shadow: var(--shadow); height: 100%;">
+                        <h3 style="color: var(--primary-color); margin-bottom: 20px;">Send Us a Message</h3>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" class="form-control" placeholder="Message Subject" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="cta-button" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 50px; text-align: center;">
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Visit Our Campus</h3>
+                <p>We welcome prospective students and parents to visit our campus and see our facilities firsthand. Please contact us to schedule a visit.</p>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Page -->
+        <section id="photo" class="page">
+            <h2 class="page-title">Photo Gallery</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">A glimpse into life at NSGurukulam - our campus, students, events, and activities.</p>
+            
+            <div class="gallery">
+                <!-- Provided images from the file content -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="NSGurukulam Campus">
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Classroom Learning">
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Students in Library">
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Science Lab">
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1524178234883-043d5c3f3cf4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Sports Activities">
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Cultural Events">
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px;">
+                <p>These images showcase the vibrant learning environment and various activities at NSGurukulam.</p>
+            </div>
+        </section>
+
+        <!-- Videos Page -->
+        <section id="video" class="page">
+            <h2 class="page-title">Video Gallery</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">Watch videos from our campus events, student performances, and educational activities.</p>
+            
+            <div class="video-gallery">
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <div class="video-info">
+                        <h4>Campus Tour 2023</h4>
+                        <p>Take a virtual tour of our campus facilities and learning environments.</p>
+                    </div>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <div class="video-info">
+                        <h4>Annual Sports Day</h4>
+                        <p>Highlights from our annual sports day event with student performances.</p>
+                    </div>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <div class="video-info">
+                        <h4>Science Fair Exhibition</h4>
+                        <p>Student projects and innovations showcased at our annual science fair.</p>
+                    </div>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <div class="video-info">
+                        <h4>Cultural Program 2023</h4>
+                        <p>Traditional performances by students celebrating cultural diversity.</p>
+                    </div>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <div class="video-info">
+                        <h4>Teacher's Day Celebration</h4>
+                        <p>Special events and activities to honor our dedicated teaching staff.</p>
+                    </div>
+                </div>
+                
+                <div class="video-item">
+                    <div class="video-thumbnail">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <div class="video-info">
+                        <h4>Parent-Teacher Interaction</h4>
+                        <p>Insights into our collaborative approach to student development.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">More Videos on Our YouTube Channel</h3>
+                <p>Subscribe to our YouTube channel for more videos about student life, educational content, and school events.</p>
+                <a href="#" class="cta-button" style="margin-top: 20px;">Visit Our YouTube Channel</a>
+            </div>
+        </section>
+
+        <!-- Application Form Page -->
+        <section id="application" class="page">
+            <h2 class="page-title">Application Form</h2>
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 40px;">Please fill out the form below to apply for admission to NSGurukulam. We'll contact you within 3-5 business days.</p>
+            
+            <div class="form-container">
+                <form id="admissionForm">
+                    <h3 style="color: var(--primary-color); margin-bottom: 30px;">Student Information</h3>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="studentFirstName">Student's First Name *</label>
+                            <input type="text" id="studentFirstName" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="studentLastName">Student's Last Name *</label>
+                            <input type="text" id="studentLastName" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dob">Date of Birth *</label>
+                            <input type="date" id="dob" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="gender">Gender</label>
+                            <select id="gender" class="form-control">
+                                <option value="">Select</option>
+                                <option value="male">Male</option>
+                                <option value="female">Female</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="grade">Grade Applying For *</label>
+                        <select id="grade" class="form-control" required>
+                            <option value="">Select Grade</option>
+                            <option value="pre-school">Pre-School</option>
+                            <option value="grade1">Grade 1</option>
+                            <option value="grade2">Grade 2</option>
+                            <option value="grade3">Grade 3</option>
+                            <option value="grade4">Grade 4</option>
+                            <option value="grade5">Grade 5</option>
+                            <option value="grade6">Grade 6</option>
+                            <option value="grade7">Grade 7</option>
+                            <option value="grade8">Grade 8</option>
+                            <option value="grade9">Grade 9</option>
+                            <option value="grade10">Grade 10</option>
+                        </select>
+                    </div>
+                    
+                    <h3 style="color: var(--primary-color); margin: 40px 0 20px;">Parent/Guardian Information</h3>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="parentName">Parent/Guardian Name *</label>
+                            <input type="text" id="parentName" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="relationship">Relationship to Student *</label>
+                            <input type="text" id="relationship" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="parentEmail">Email Address *</label>
+                            <input type="email" id="parentEmail" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="parentPhone">Phone Number *</label>
+                            <input type="tel" id="parentPhone" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="address">Address *</label>
+                        <textarea id="address" class="form-control" rows="3" required></textarea>
+                    </div>
+                    
+                    <h3 style="color: var(--primary-color); margin: 40px 0 20px;">Previous School Information</h3>
+                    
+                    <div class="form-group">
+                        <label for="previousSchool">Name of Previous School</label>
+                        <input type="text" id="previousSchool" class="form-control">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="lastGrade">Last Grade Completed</label>
+                            <input type="text" id="lastGrade" class="form-control">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="yearLeft">Year Left</label>
+                            <input type="text" id="yearLeft" class="form-control">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="additionalInfo">Additional Information</label>
+                        <textarea id="additionalInfo" class="form-control" rows="4" placeholder="Any other information you'd like to share..."></textarea>
+                    </div>
+                    
+                    <div style="margin: 30px 0;">
+                        <input type="checkbox" id="agreeTerms" required>
+                        <label for="agreeTerms">I agree to the terms and conditions and confirm that all information provided is accurate. *</label>
+                    </div>
+                    
+                    <button type="submit" class="cta-button" style="width: 100%;">Submit Application</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>NSGurukulam</h3>
+                    <p>Excellence in education since 2019. We provide quality education that nurtures young minds and prepares them for future challenges.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-page="home">Home</a></li>
+                        <li><a href="#" class="nav-link" data-page="about">About Us</a></li>
+                        <li><a href="#" class="nav-link" data-page="admission">Admission</a></li>
+                        <li><a href="#" class="nav-link" data-page="program">Programs</a></li>
+                        <li><a href="#" class="nav-link" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#" class="nav-link" data-page="photo">Photo Gallery</a></li>
+                        <li><a href="#" class="nav-link" data-page="video">Video Gallery</a></li>
+                        <li><a href="#" class="nav-link" data-page="application">Application Form</a></li>
+                        <li><a href="#">Academic Calendar</a></li>
+                        <li><a href="#">School Policies</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Saket-5, Dhumbarahi, Kathmandu</li>
+                        <li><i class="fas fa-phone"></i> 011-491466</li>
+                        <li><i class="fas fa-envelope"></i> nsgurukul@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Sun-Fri: 9AM-5PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 NSGurukulam. All Rights Reserved. | Established in 2019</p>
+                <p>This website is for frontend demonstration purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Page Navigation
+        const navLinks = document.querySelectorAll('.nav-link');
+        const pages = document.querySelectorAll('.page');
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                
+                // Get the target page
+                const targetPage = link.getAttribute('data-page');
+                
+                // Hide all pages
+                pages.forEach(page => {
+                    page.classList.remove('active');
+                });
+                
+                // Show the target page
+                document.getElementById(targetPage).classList.add('active');
+                
+                // Update active nav link
+                navLinks.forEach(navLink => {
+                    navLink.classList.remove('active');
+                });
+                link.classList.add('active');
+                
+                // Close mobile menu if open
+                navMenu.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+                
+                // Scroll to top of page
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        });
+        
+        // Form Submission Handling
+        const contactForm = document.getElementById('contactForm');
+        const admissionForm = document.getElementById('admissionForm');
+        
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for your message! We will get back to you soon.');
+                contactForm.reset();
+            });
+        }
+        
+        if (admissionForm) {
+            admissionForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for submitting your application! We will contact you within 3-5 business days.');
+                admissionForm.reset();
+            });
+        }
+        
+        // Set current year in footer
+        document.querySelector('.copyright p').innerHTML = `&copy; ${new Date().getFullYear()} NSGurukulam. All Rights Reserved. | Established in 2019`;
+    </script>
+</body>
+</html>
